@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Integration Portfolio • Sania Bhall</title>
+    <meta name="description" content="Portfolio of an Integration Architect & API Specialist across multiple domains: iPaaS, EDI, event-driven systems, and cloud-native integrations." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="#hero" aria-label="Home">
+          <span class="logo" aria-hidden="true">⇄</span>
+          <span class="brand-text">Integration Portfolio</span>
+        </a>
+
+        <button id="navToggle" class="icon-btn" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+          <span class="icon">☰</span>
+        </button>
+
+        <ul id="siteNav" class="nav-list" data-collapsible>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#playbooks">Playbooks</a></li>
+          <li><a href="#certs">Certifications</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="top-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle color theme" aria-pressed="false" title="Theme">
+            <span class="icon" aria-hidden="true">🌗</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
